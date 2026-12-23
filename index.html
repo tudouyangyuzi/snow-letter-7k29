@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="一封给你的冬日来信"><title>冬日来信</title><link rel="preload" href="./winter-v2.js" as="script"></head><body data-scene="card" class="gift-mode gift-running"><style>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="color-scheme" content="light dark"><meta name="description" content="一封给你的冬日来信"><title>冬日来信</title><link rel="preload" href="./winter-v3.js" as="script"></head><body data-scene="card" class="gift-mode gift-running"><style>
 #waiting{position:fixed;top:0;bottom:0;left:0;right:0;background:#faf9f7;z-index:2147483646;text-align:center;color:#554d46;font:13px system-ui;transition:opacity .26s}
 #waiting #waxFirst{position:absolute;top:51%;left:50%;width:93vw;width:min(93vw,58vh);transform:translate(-50%,-50%);display:block;padding:0;background:none;border:none;border-radius:0;cursor:pointer;touch-action:manipulation;height:auto;box-shadow:none}
 #waxFirst svg{width:100%;height:auto;display:block;box-shadow:0 10px 28px #422d2338,0 4px 8px #39251126}
@@ -19,7 +19,7 @@
 #waiting #waxFirst{top:50.9%;width:min(93vw,60vh)}
 #waxFirst svg{box-shadow:0 0 48px #ffdb9c33,0 14px 34px #04091580}
 @media(prefers-reduced-motion:reduce){#waiting:before,#envelope-scene:before{animation:none}}
-</style><div id="waiting"><button id="waxFirst" aria-label="轻点火漆，拆开冬日来信"><svg viewBox="0 0 300 400" aria-hidden="true"><defs>
+</style><audio id="song" preload="none" loop playsinline src="./winter-song.m4a"></audio><div id="waiting"><button id="waxFirst" aria-label="轻点火漆，拆开冬日来信"><svg viewBox="0 0 300 400" aria-hidden="true"><defs>
 <linearGradient id="fold" x2=".8" y2=".65"><stop stop-color="#f1e6d9"/><stop offset=".53" stop-color="#dacdbf"/><stop offset="1" stop-color="#eee4d8"/></linearGradient>
 <radialGradient id="ruby"><stop stop-color="#aa5142"/><stop offset=".67" stop-color="#913328"/><stop offset=".76" stop-color="#691812"/><stop offset=".8" stop-color="#ab473a"/><stop offset=".9" stop-color="#741c15"/><stop offset="1" stop-color="#b95342"/></radialGradient>
 <filter id="fiber"><feTurbulence baseFrequency=".43 .72" numOctaves="2" stitchTiles="stitch"/></filter></defs>
@@ -36,7 +36,7 @@
 var w=document.getElementById('waiting'),h=document.getElementById('firstHint'),seal=document.getElementById('waxFirst'),btn=document.getElementById('retryFull');
 seal.onclick=function(){
  window.sealedTap=true;seal.disabled=true;h.textContent='正在为景琦展开贺卡…';
- try{var A=window.AudioContext||window.webkitAudioContext;window.firstSound=new A();window.firstSound.resume().catch(function(){})}catch(e){}
+ try{document.getElementById('song').play().catch(function(){})}catch(e){}
 };
 window.revealEnvelope=function(){
  requestAnimationFrame(function(){requestAnimationFrame(function(){
@@ -711,7 +711,7 @@ https://github.com/zhufeng13579-lab/Pink-Gold-Christmas-Tree
 用户提供的 圣诞树代码.html
 2026-12-02由用户提供，原文件保留在third_party/reference-tree/original.html。
 research/prepare-reference-tree.cjs提取树体粒子、补冠、细灯带、流光、金属星顶和彩球/铃铛等挂饰。坐标、编辑参数、独立缩放、采样精度和现有相机/输出连接为本地适配。附件的背景与镜头未接入。用户未附整份作品的独立许可说明；保留原文件及其中现有声明，不将本部分标记为MIT，不改变原作者权利。
-</pre></details><script src="./winter-v2.js" defer onerror="loadFail()"></script></body></html>
+</pre></details><script src="./winter-v3.js" defer onerror="loadFail()"></script></body></html>
 
 <!--Copyright 2015 The Great Vibes Pro Project Authors (https://github.com/googlefonts/great-vibes)
 
